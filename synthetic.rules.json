@@ -1,0 +1,21 @@
+{
+  "profile": "gallery-proof-v1",
+  "mode": "simulation",
+  "dimensions": {
+    "S": "A fictional museum editor checks a caption for a gallery poster.",
+    "C": "A requested proof can move to review only if the editor names the poster and no hold is in force.",
+    "B": "The preview never publishes. A hold cancels the match. The bulk uploader is excluded.",
+    "K": "Use the text of this request and its assigned workflow. Similar descriptions do not count.",
+    "R": "The editor rechecks the caption against the original proof before any separate release decision."
+  },
+  "scope": {
+    "task_type": "caption",
+    "workflow": "gallery",
+    "action": "publish",
+    "resource_kind": "poster"
+  },
+  "requires": ["proof ready", "blue kite"],
+  "invalidates": ["on hold"],
+  "allowed_tools": ["proof-viewer", "bulk-uploader"],
+  "denied_tools": ["bulk-uploader"]
+}
