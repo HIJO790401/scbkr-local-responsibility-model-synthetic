@@ -14,7 +14,7 @@
 
 ## 商業合作
 
-團隊可洽談把審核接進現有工作流程。例如，客服回信先交主管核准，核准後若有改稿就退回重審，並保留審核紀錄。雙方先選一項流程，用合成案例試做，逐案約定整合範圍、交付內容、驗收標準與授權條件。[洽談專案](https://silentschool.studio/zh/demo/scbkr#scbkr-commercial)
+團隊可洽談把審核接進現有工作流程。例如，客服回信先交主管核准，核准後若有改稿就退回重審，並保留審核紀錄。雙方先選一項流程，用合成案例試做，逐案約定整合範圍、交付內容、驗收標準與授權條件。[來信洽談專案](mailto:wenyao@silentschool.studio?subject=SCBKR)
 
 ## 這個 GitHub 範例能做什麼？
 
@@ -30,7 +30,7 @@ Different wording can lead to missed violations, and models can make mistakes. A
 
 ## Commercial projects
 
-Teams can [discuss a pilot](https://silentschool.studio/en/demo/scbkr#scbkr-commercial) for one workflow. A support team could require supervisor approval before sending a reply, return edited drafts for review and keep a decision record. We can test the workflow with synthetic cases and agree on integration scope, deliverables, acceptance criteria and licensing terms for each project.
+Teams can [email us about a pilot](mailto:wenyao@silentschool.studio?subject=SCBKR) for one workflow. A support team could require supervisor approval before sending a reply, return edited drafts for review and keep a decision record. We can test the workflow with synthetic cases and agree on integration scope, deliverables, acceptance criteria and licensing terms for each project.
 
 ## Offline example · 離線範例
 
